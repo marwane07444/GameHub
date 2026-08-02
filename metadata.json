@@ -1,0 +1,8 @@
+{
+  "name": "GameHub",
+  "description": "Unlock the Best in Apps and Games",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
